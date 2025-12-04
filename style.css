@@ -1,0 +1,128 @@
+body {
+    font-family: 'Manjari', sans-serif;   
+    padding:24px; 
+    background:#f8fafc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    background-color: #C2E2FA;
+}
+
+.wrapper {
+    border: 1px solid #ddd;
+    background-color: #FFF1CB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 50px 60px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.dropdown {
+    position: relative;
+    width: 320px;
+    max-width: 100%;
+    font-family: 'Manjari', sans-serif;   
+    user-select: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.dropdown__control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    transition: border-color .12s, box-shadow .12s;
+}
+.dropdown__control:focus {
+    outline: none;
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 4px rgba(124,58,237,0.08);
+}
+
+.dropdown__placeholder {
+    color: #64748b;
+    font-size: 14px;
+}
+.dropdown__value {
+    font-size: 14px;
+    color: #0f172a;
+}
+
+.dropdown__arrow {
+    width: 18px;
+    height: 18px;
+    transform: rotate(0deg);
+    transition: transform .18s;
+}
+.dropdown.open .dropdown__arrow {
+    transform: rotate(180deg);
+}
+
+/* Options list (dropdown panel) */
+.dropdown__menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    max-height: 220px;
+    overflow: auto;
+    box-shadow: 0 8px 20px rgba(2,6,23,0.08);
+    z-index: 40;
+    padding: 6px;
+    opacity: 0;
+    transform-origin: top;
+    transform: translateY(-6px) scale(.98);
+    transition: opacity .15s ease, transform .15s ease;
+    pointer-events: none;
+}
+.dropdown.open .dropdown__menu {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+/* Option item */
+.dropdown__option {
+    padding: 9px 10px;
+    border-radius: 6px;
+    margin: 4px 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+.dropdown__option:hover {
+    background: rgba(15,23,42,0.04);
+}
+
+/* Selected highlight */
+.dropdown__option--selected {
+    background: rgba(124,58,237,0.12);
+    color: #4c1d95;
+    font-weight: 600;
+}
+
+/* Focused option (keyboard nav) */
+.dropdown__option--focus {
+    outline: 2px solid rgba(99,102,241,0.12);
+    background: rgba(99,102,241,0.06);
+}
+
+/* Small helper text */
+.hint {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #475569;
+}

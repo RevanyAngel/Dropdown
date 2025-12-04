@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dropdown</title>
+  <link href="https://fonts.cdnfonts.com/css/manjari-2" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <h2>Jika dilahirkan menjadi hewan, kamu mau jadi apa?</h2>
+    <div class="dropdown" id="myDropdown" tabindex="0" aria-haspopup="listbox" aria-expanded="false">
+        <div class="dropdown__control" id="dropdownControl" role="button" aria-labelledby="dropdownLabel">
+        <div id="dropdownLabel" class="dropdown__placeholder">Pilih satu...</div>
+        <svg class="dropdown__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        </div>
+
+        <div class="dropdown__menu" id="dropdownMenu" role="listbox" aria-labelledby="dropdownLabel">
+        </div>
+    </div>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
